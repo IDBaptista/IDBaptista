@@ -34,10 +34,10 @@ Tenho afinidade com desenvolvimento **Back-end** e **Análise de Dados**, unindo
 
 <div>
   <a href="https://www.linkedin.com/in/idbaptista" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=brown" alt="LinkedIn" />
   </a>
   <a href="mailto:isabelly.diasbap@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=brown" alt="Gmail" />
   </a>
 </div>
 
