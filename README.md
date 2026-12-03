@@ -1,15 +1,32 @@
-## Bem vindo(a) ao meu Git Hub!!
+## Olá, boas-vindas ao meu GitHub! 👋
 
-## Sobre mim
-<i>É um prazer tê-lo aqui. Me chamo Isabelly, sou formada em Desenvolvimento de Sistemas pelo SENAI-SP e estou cursando Ciência de Dados pela FATEC Santana de Parnaíba.<br>
-Possuo conhecimentos em HTML, CSS, SQLITE, Python - Flask, Pandas e JavaScript. Com afinidade em Back-end e área de dados tenho uma maior visão de carreira nesta área da tecnologia. Com foco em construir experiência na área e mostrar meus projetos como forma de apresentar o conhecimento adquirido.<br> 
+### Sobre mim
+Me chamo **Isabelly Dias Baptista**, sou Técnica em Desenvolvimento de Sistemas formada pelo **SENAI-SP** e atualmente curso **Ciência de Dados** na **FATEC Santana de Parnaíba**. 
 
-## Tech e Ferramentas 
-[![Skills](https://skillicons.dev/icons?i=js,html,css,py,sqlite,vscode,flask,mysql,windows,apple)](https://skillicons.dev)
+Tenho afinidade com desenvolvimento **Back-end** e **Análise de Dados**, unindo a construção de aplicações e APIs REST ao tratamento, limpeza e visualização de dados para apoiar a tomada de decisões. Este espaço reúne meus projetos práticos e estudos contínuos na área de tecnologia.
 
+---
 
-## Entre em contato! 📱
-- 🌊 LinkedIn: [in/IDBaptista](www.linkedin.com/in/idbaptista)
-- 📮 Email: isabelly.diasbap@gmail.com
+### Tech e Ferramentas 🛠️
 
-<i> Obrigada pela sua visita. </i>
+**Linguagens, Frameworks e Web:**
+<p>
+  <img src="https://skillicons.dev/icons?i=py,flask,js,html,css,bootstrap" alt="Linguagens e Web" />
+</p>
+
+**Dados, Bancos de Dados e Ferramentas:**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,oracle,sqlite,git,github,vscode,windows,apple" alt="Dados e Ferramentas" />
+</p>
+
+* **Análise e BI:** Python (Pandas), Google Colaboratory e Looker Studio
+* **Integração:** Consumo e desenvolvimento de APIs REST
+* **Outros:** Banco de Dados Oracle (em estudo) e Adobe Illustrator (básico)
+
+---
+
+### Entre em contato 📬
+* 💼 **LinkedIn:** [linkedin.com/in/idbaptista](https://www.linkedin.com/in/idbaptista)
+* 📧 **E-mail:** [isabelly.diasbap@gmail.com](mailto:isabelly.diasbap@gmail.com)
+
+*Obrigada pela visita!*
