@@ -9,7 +9,6 @@ Tenho afinidade com desenvolvimento **Back-end** e **Análise de Dados**, unindo
 
 - 🎓 **Formação:** Tecnologia em Ciência de Dados — FATEC Santana de Parnaíba.
 - 💻 **Atuação:** Back-end (Python/Flask) e Análise de Dados (Pandas, SQL e BI).
-- 🌱 Banco de Dados Oracle e modelagem relacional.
 
 ---
 
