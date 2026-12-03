@@ -16,7 +16,7 @@ Tenho afinidade com desenvolvimento **Back-end** e **Análise de Dados**, unindo
 
 **Dados, Bancos de Dados e Ferramentas:**
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,oracle,sqlite,git,github,vscode,windows,apple" alt="Dados e Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vscode,windows,apple" alt="Dados e Ferramentas" />
 </p>
 
 * **Análise e BI:** Python (Pandas), Google Colaboratory e Looker Studio
