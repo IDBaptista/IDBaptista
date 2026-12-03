@@ -3,11 +3,11 @@
 ### Sobre mim
 Me chamo **Isabelly Dias Baptista**, sou Técnica em Desenvolvimento de Sistemas formada pelo **SENAI-SP** e atualmente curso **Ciência de Dados** na **FATEC Santana de Parnaíba**[cite: 1].
 
-Tenho afinidade com desenvolvimento **Back-end** e **Análise de Dados**, unindo a construção de aplicações e APIs REST ao tratamento, limpeza e visualização de dados para apoiar a tomada de decisões[cite: 1, 2, 3].
+Tenho afinidade com desenvolvimento **Back-end** e **Análise de Dados**, unindo a construção de aplicações e APIs REST ao tratamento, limpeza e visualização de dados para apoiar a tomada de decisões.
 
-- 🎓 **Formação:** Tecnologia em Ciência de Dados — FATEC Santana de Parnaíba[cite: 1]
-- 💻 **Atuação:** Back-end (Python/Flask) e Análise de Dados (Pandas, SQL e BI)[cite: 1, 2, 3]
-- 🌱 Banco de Dados Oracle e modelagem relacional[cite: 1]
+- 🎓 **Formação:** Tecnologia em Ciência de Dados — FATEC Santana de Parnaíba.
+- 💻 **Atuação:** Back-end (Python/Flask) e Análise de Dados (Pandas, SQL e BI).
+- 🌱 Banco de Dados Oracle e modelagem relacional.
 
 ---
 
