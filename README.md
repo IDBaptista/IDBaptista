@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+boas-vindas+ao+meu+GitHub!+%F0%9F%91%8B" alt="Olá, boas-vindas ao meu GitHub!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B08968&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+bem-vindo+ao+meu+GitHub!+%F0%9F%91%8B" alt="Olá, bem-vindo ao meu GitHub!" />
 </div>
 
 ### Sobre mim
